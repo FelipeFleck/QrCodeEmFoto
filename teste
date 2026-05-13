@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para a garota que ilumina meu universo 💜</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #0b0618, #1a1035, #2a1458);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow-x: hidden;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      width: 100%;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #d6a6ff;
+      margin-bottom: 15px;
+      text-shadow: 0 0 15px rgba(214,166,255,0.6);
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      margin-bottom: 35px;
+    }
+
+    .photo {
+      width: 100%;
+      border-radius: 30px;
+      overflow: hidden;
+      box-shadow: 0 0 35px rgba(170, 110, 255, 0.5);
+      border: 3px solid rgba(255,255,255,0.15);
+      margin-bottom: 30px;
+    }
+
+    .photo img {
+      width: 100%;
+      display: block;
+    }
+
+    .message {
+      font-size: 1.3rem;
+      line-height: 1.8;
+      margin-bottom: 30px;
+      color: #f3e8ff;
+    }
+
+    .heart {
+      color: #d6a6ff;
+    }
+
+    .music-player {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 25px;
+      padding: 25px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 0 25px rgba(170,110,255,0.25);
+    }
+
+    .song-title {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .artist {
+      color: #d6a6ff;
+      margin-bottom: 20px;
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .stars {
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(2px 2px at 40px 70px, #d6a6ff, transparent),
+        radial-gradient(1px 1px at 90px 40px, white, transparent),
+        radial-gradient(2px 2px at 160px 120px, #d6a6ff, transparent);
+      background-size: 220px 220px;
+      opacity: 0.35;
+      z-index: -1;
+    }
+
+    @media (max-width: 700px) {
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      .message {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="stars"></div>
+
+  <div class="container">
+    <h1>Para a garota que ilumina meu universo 💜</h1>
+    <p class="subtitle">Uma música. Um momento. Nosso amor.</p>
+
+    <div class="photo">
+      <!-- TROQUE o nome da imagem abaixo pela sua foto -->
+      <img src="foto-bts.jpg" alt="Nós dois com BTS" />
+    </div>
+
+    <div class="message">
+      Desde que você entrou na minha vida, tudo ficou mais bonito.
+      <br /><br />
+      Cada momento com você parece música para o meu coração.
+      <br /><br />
+      Obrigado por iluminar meu universo todos os dias. <span class="heart">💜</span>
+      <br /><br />
+      Eu te amo infinitamente.
+    </div>
+
+    <div class="music-player">
+      <div class="song-title">Like Animals</div>
+      <div class="artist">BTS</div>
+
+      <!-- TROQUE o nome do áudio abaixo pelo arquivo da música -->
+      <audio controls autoplay loop>
+        <source src="like-animals.mp3" type="audio/mpeg" />
+        Seu navegador não suporta áudio.
+      </audio>
+    </div>
+  </div>
+</body>
+</html>
